@@ -1,10 +1,10 @@
 <!doctype html>
                         <html lang="en">
                         <head>
-                        <meta charset="utf-8">
-                        <meta name="viewport" content="width=device-width, initial-scale=1">
-                        <title>FFT Sync</title>
-                        <style>
+                                                <meta charset="utf-8">
+                                                <meta name="viewport" content="width=device-width, initial-scale=1">
+                                                <title>FFM Sync</title>
+                                                <style>
                         :root{--bg:#04202b;--line:#2c3f4a;--tx:#e8eaee;--mut:#8f97a6;--ok:#4fd1a1;--warn:#f2b84b;--err:#ff7b7b;--up:#7db4ff}
                         *{box-sizing:border-box}
                         html,body{height:100%;margin:0}
@@ -157,9 +157,9 @@
                           <div id="log" aria-live="off"></div>
                           <div id="tree"><div class="te">No folder connected</div></div>
                             <div id="helpBox"><div class="help">
-                              <h2>Welcome to FFT Sync</h2>
-                              <ol>
-                                <li>Click <b>Add Pictures Folder</b> and pick where the <b>FFT</b> folder should be created (for example Documents). Allow the permission when the browser asks.</li>
+                                                          <h2>Welcome to FFM Sync</h2>
+                                                          <ol>
+                                                            <li>Click <b>Add Pictures Folder</b> and pick where the <b>FFM</b> folder should be created (for example Documents). Allow the permission when the browser asks.</li>
                                 <li>Files from the cloud download into that folder. Anything you add, edit or delete there syncs automatically every few seconds.</li>
                                 <li>Keep this page open while you work. Click <b>Refresh</b> to sync right away.</li>
                                 <li>After reloading the page, click anywhere once to reconnect. Choose <b>Allow on every visit</b> in the prompt to skip this step.</li>
@@ -169,12 +169,12 @@
                             </div></div>
                         </div>
                         <div class="bar">
-                          <div id="catBar"></div>
-                          <button class="main" id="bSetup" title="Create FFT folder & sync" aria-label="Create FFT folder and sync"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 11v4M10 13h4"/></svg><span>Add Pictures Folder</span></button>
-                            <button id="bRefresh" title="Refresh" aria-label="Refresh"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><span>Refresh</span></button>
-                              <button id="bAdd" title="Add files from phone" aria-label="Add files from phone"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M12 11v6M9 14h6"/></svg><span>Add Files</span></button>
-                                    <button id="bHelp" title="Help" aria-label="Help"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>Help</span></button>
-                          <button id="bZip" title="Download FFT.zip" aria-label="Download FFT.zip"><svg viewBox="0 0 24 24"><path d="M12 4v10M8 10l4 4 4-4M5 19h14"/></svg></button>
+                                                  <div id="catBar"></div>
+                                                  <button class="main" id="bSetup" title="Create FFM folder & sync" aria-label="Create FFM folder and sync"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M12 11v4M10 13h4"/></svg><span>Add Pictures Folder</span></button>
+                                                    <button id="bRefresh" title="Refresh" aria-label="Refresh"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg><span>Refresh</span></button>
+                                                      <button id="bAdd" title="Add files from phone" aria-label="Add files from phone"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M12 11v6M9 14h6"/></svg><span>Add Files</span></button>
+                                                            <button id="bHelp" title="Help" aria-label="Help"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg><span>Help</span></button>
+                                                  <button id="bZip" title="Download FFM.zip" aria-label="Download FFM.zip"><svg viewBox="0 0 24 24"><path d="M12 4v10M8 10l4 4 4-4M5 19h14"/></svg></button>
                           <button class="danger" id="bRestore" title="Wipe folder and restore master" aria-label="Wipe folder and restore master"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
                           <button id="bTheme" title="Switch theme" aria-label="Switch theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><span>Theme</span></button>
                           <button id="bMaster" title="Save current folder as master" aria-label="Save current folder as master"><svg viewBox="0 0 24 24"><path d="M5 3h11l3 3v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg></button>
@@ -183,9 +183,9 @@
                         </div>
                         
                         <script>
-                        'use strict';
-                        const NAME = 'FFT';
-                        const VERSION = '1.0';
+                                                'use strict';
+                                                const NAME = 'FFM';
+                                                const VERSION = '1.0';
                         const DB_URL = 'https://system-data-bf026-default-rtdb.asia-southeast1.firebasedatabase.app';
                         const DB_PATH = 'extSync/fft';
                         const POLL_MS = 3000;
@@ -895,10 +895,10 @@
                         }
                         
                         async function resumeFolder() {
-                          try {
-                            const h = await idbGet(HANDLE_KEY);
-                            if (!h) return false;
-                            const p = await h.requestPermission({ mode: 'readwrite' });
+                                                  try {
+                                                    const h = await idbGet(HANDLE_KEY);
+                                                    if (!h || h.name !== NAME) return false;
+                                                    const p = await h.requestPermission({ mode: 'readwrite' });
                             log('info', 'folder permission: ' + p);
                             if (p !== 'granted') return false;
                             await useFolder(h, false);
@@ -1233,9 +1233,9 @@
                             setStatus('idle', 'No folder');
                           } catch (e) { log('err', 'cloud check failed: ' + e.message); setStatus('error', 'Cloud unreachable'); }
                           try {
-                            const h = await idbGet(HANDLE_KEY);
-                            if (h) {
-                              const p = await h.queryPermission({ mode: 'readwrite' });
+                                                      const h = await idbGet(HANDLE_KEY);
+                                                      if (h && h.name === NAME) {
+                                                        const p = await h.queryPermission({ mode: 'readwrite' });
                               log('info', 'saved folder "' + h.name + '", permission: ' + p);
                               if (p === 'granted') await useFolder(h, false);
                               else {
